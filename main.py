@@ -4,7 +4,7 @@ Writes the line (<=400 characters) to entry.txt in the output directory."""
 
 import os
 
-ENTRY = 'Smash 150 g of 80/20 beef into a ripping-hot cast-iron pan, salt and pepper it, cook 90 seconds until the edges go lacy, flip once, lay on American cheese, splash in water and lid it for 30 seconds to steam-melt, then land it on a butter-toasted potato bun with pickles, diced white onion, shredded lettuce and mayo-ketchup-mustard sauce — eat it over the sink.'
+ENTRY = 'Smash 150 g of cold 80/20 beef paper-thin in a ripping-hot dry cast-iron pan, salt and pepper the raw top, cook 90 seconds until the edges go lacy, scrape-flip once, add American cheese, splash in water, lid 30 seconds to steam-melt, then land it on a butter-toasted potato bun with 2:1:1 mayo-ketchup-mustard, pickles, onion and lettuce — rest a minute, eat over the sink.'
 
 
 def main() -> None:
